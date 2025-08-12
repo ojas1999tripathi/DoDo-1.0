@@ -1,0 +1,13 @@
+{
+  "employees": [
+    { "id": "1", "name": "Aisha Singh", "role": "Designer", "status": "online", "email": "aisha@example.com" },
+    { "id": "2", "name": "Ravi Patel", "role": "Engineer", "status": "away", "email": "ravi@example.com" },
+    { "id": "3", "name": "Maya Rao", "role": "Product", "status": "offline", "email": "maya@example.com" }
+  ],
+  "tools": [
+    { "id": "t1", "name": "Gmail", "url": "https://mail.google.com", "category": "email" },
+    { "id": "t2", "name": "Google Drive", "url": "https://drive.google.com", "category": "storage" },
+    { "id": "t3", "name": "Google Sheets", "url": "https://sheets.google.com", "category": "sheets" }
+  ],
+  "suggestions": []
+}
