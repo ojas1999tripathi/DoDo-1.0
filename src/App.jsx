@@ -18,3 +18,5 @@ export default function App() {
     </Router>
   );
 }
+
+OPENAI_API_KEY=sk-...
